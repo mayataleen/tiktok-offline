@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Deep purple background -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#6A1B9A" />
+        </shape>
+    </item>
+    
+    <!-- Rounded square container with light purple background (squircle) -->
+    <item
+        android:width="200dp"
+        android:height="200dp"
+        android:gravity="center">
+        <shape android:shape="rectangle">
+            <solid android:color="#E1BEE7" />
+            <corners android:radius="32dp" />
+        </shape>
+    </item>
+    
+    <!-- Logo centered inside rounded square -->
+    <item
+        android:width="160dp"
+        android:height="160dp"
+        android:gravity="center">
+        <bitmap android:gravity="center" android:src="@drawable/splash"/>
+    </item>
+</layer-list>
